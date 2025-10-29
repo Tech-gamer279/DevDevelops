@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Right or Wrong Quiz</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Try answering these questions</h1>
+
+            <div class="media">
+                <div class="video-wrapper" id="videoWrapper">
+                    <iframe id="video" width="560" height="315" src="https://www.youtube-nocookie.com/embed/_7R4SflsINU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div id="videoFallback" class="video-fallback" style="margin-top:8px; display:none;">
+                        <a id="videoLink" href="#" target="_blank" rel="noopener">Open this video on YouTube</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="quiz" class="quiz">
+                <div class="quiz-header">
+                    <div id="progress" class="progress">Question 1 of 1</div>
+                    <h2 id="question">Loading question...</h2>
+                </div>
+                <ul id="options" class="options">
+                    <!-- options injected by JS -->
+                </ul>
+                <div class="actions">
+                    <button id="prevBtn" class="btn secondary" disabled>Previous</button>
+                    <button id="nextBtn" class="btn">Next</button>
+                    <button id="submitBtn" class="btn primary" disabled>Submit</button>
+                </div>
+                <div id="feedback" class="feedback" aria-live="polite"></div>
+                <div id="result" class="result" hidden></div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -36,7 +36,66 @@ const questions = [
         ],
         explanation: "Putting lights on is bad for the environment and the economy"
     },
-
+    {
+        id: 4,
+        text: "Should we recycle plastic bottles when possible?",
+        videoId: "",
+        options: [
+            { id: "a", text: "Yes, recycling reduces waste", correct: true },
+            { id: "b", text: "No, recycling doesn't help", correct: false },
+            { id: "c", text: "Only if they're very dirty", correct: false },
+            { id: "d", text: "Only if made of glass", correct: false }
+        ],
+        explanation: "Recycling plastic reduces landfill waste and the need for new plastic production."
+    },
+    {
+        id: 5,
+        text: "Is it safe to run with scissors?",
+        videoId: "",
+        options: [
+            { id: "a", text: "Yes, it's fine", correct: false },
+            { id: "b", text: "Only when supervised", correct: false },
+            { id: "c", text: "No, it's dangerous", correct: true },
+            { id: "d", text: "Only outdoors", correct: false }
+        ],
+        explanation: "Running with sharp objects can cause serious injuries; walk and keep them pointed down."
+    },
+    {
+        id: 6,
+        text: "When crossing the road, should you look both ways first?",
+        videoId: "",
+        options: [
+            { id: "a", text: "Yes, always look both ways", correct: true },
+            { id: "b", text: "No, just listen for cars", correct: false },
+            { id: "c", text: "Only at night", correct: false },
+            { id: "d", text: "Only if traffic is heavy", correct: false }
+        ],
+        explanation: "Looking both ways helps you spot oncoming vehicles and cross safely."
+    },
+    {
+        id: 7,
+        text: "Is it safe to share your account passwords with friends?",
+        videoId: "",
+        options: [
+            { id: "a", text: "Yes, if you trust them", correct: false },
+            { id: "b", text: "No, never share passwords", correct: true },
+            { id: "c", text: "Only for games", correct: false },
+            { id: "d", text: "Only temporary ones", correct: false }
+        ],
+        explanation: "Sharing passwords can compromise your privacy and security; use account-sharing features instead."
+    },
+    {
+        id: 8,
+        text: "Should you overwater indoor plants frequently?",
+        videoId: "",
+        options: [
+            { id: "a", text: "Yes, they always need more water", correct: false },
+            { id: "b", text: "No, overwatering can harm plants", correct: true },
+            { id: "c", text: "Only in winter", correct: false },
+            { id: "d", text: "Only if leaves are brown", correct: false }
+        ],
+        explanation: "Most indoor plants prefer well-drained soil and can suffer root rot if overwatered."
+    }
 ];
     
 // State
